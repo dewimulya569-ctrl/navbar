@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+	<head>	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0">
+		<title>navbar</title>
+		
+		<style>
+			.navbar{
+				position: flex;
+				width: 100%;
+				color: pink;
+				background: #2d4470;
+				height: 60px;
+				display: flex;
+				top: 0;
+				box-sizing: border-box;
+				padding: 0 30px;
+				z-iNdex: 1000;
+				align-items: center;
+				justify-content: space-between;
+			}
+			
+			.nav-links {
+				list-style: none;
+				display: flex;
+				gap: 25px;
+			}
+			
+			.nav-links li a {
+				color: #f4f4f9;
+				text-decoration: none;
+				font-size: 17px;
+				transition: 0.3s;
+				margin-left: 10px;
+				
+				background-color: white;
+				color: black;
+				padding: 5px 12px;
+				border-radius: 6px;
+			}
+			
+			.nav-links li a:hover {
+				background-color: white;
+				color: blue;
+			}
+			
+			#content {
+				padding: 120px 20px;
+				background: linear-gradient( #06132f, #091c47, #0c255e);
+				color: white;
+				box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+			}
+			
+			.logo {
+				color: white;
+				text-shadow: 0 0 10px #fff, 0 0 40px #ff00de;
+				font-size: 25px;
+				font-weight: bold;
+
+				padding-left: 10px;
+				background-color: #06132f;
+				border-radius: 10px;
+			}
+			
+		</style>
+	</head>
+<body>
+	<nav class="navbar">
+	<div class= "logo">
+	MLYA
+	</div>
+		<ul class="nav-links">
+		<li><a href="#">beranda</a></li>
+		<li><a href="../Belajar HTML/latihan5/profil.html">profil</a></li>
+		<li><a href="#">kontak</a></li>
+		<li><a href="#">Data Pengunjung</a>a></li>
+		</ul>
+	</nav>
+	<section id="content">
+		<h1><center>Selamat Datang</center></h1>
+		<p><center>Semoga Menikmati Web Saya...</center></p>
+	</section>
+</body>
+</html>
